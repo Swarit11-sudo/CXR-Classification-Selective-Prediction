@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+models/
+internal_test_samples/
+*.bak
+.env
+.venv/
+venv/
+*.keras
+*.h5
+*.pt
+*.pth
+*.npy
+*.npz
+*.zip
+app_with_research_graphs_backup.py
